@@ -1,40 +1,59 @@
-# Case Studies — Gazi Salauddin Reaz
+# Gazi Salauddin Reaz — Case Studies
 
-Performance marketing results from Meta, Google and TikTok advertising for e-commerce and lead-generation brands in Bangladesh, the USA and Europe. Client names are omitted where they were not published. Full portfolio: https://gazisalauddinreaz.github.io
+Performance Marketer | Meta, Google & TikTok Ads Specialist | 53+ Brands Served | $3M+ Ad Budget Managed | Helping E-commerce & Lead-Gen Brands Scale
 
-## 1. Homemade Food Brand — Bangladesh
+## All 53 Case Studies
 
-- **Result:** 17x ROAS
-- **Monthly sales:** ৳1.45 crore (৳14.5M)
-- **Summary:** Best-performing campaign to date, scaling paid advertising for a Bangladeshi homemade food company.
-
-## 2. Women's Wellness Brand — Bangladesh
-
-- **Result:** 24,000 orders in 12 months at 6.6x paid ROAS
-- **Ad spend:** $6,003.20 over 12 months across 120 campaigns
-- **Sales pattern:** About 2,000 pieces per month, roughly $60K in yearly revenue
-- **Channel mix:** Paid ads produced about 1,325 orders per month; content guidelines also supported 20–25 organic orders per day.
-
-## 3. Study-Abroad Lead Generation — StudyZen
-
-- **Result:** About 16,000 leads in 4 months
-- **Cost per lead:** $0.19 on average
-- **Ad spend:** $3,075 over 4 months
-- **Setup:** Destination campaigns for Greece, China, Malaysia, Finland and Australia, using WhatsApp and instant-form lead campaigns, supported by organic content, scripts and influencer collaborations.
-
-## 4. Hair & Beauty E-commerce
-
-- **Result:** $50K revenue in 6 months at 4.3x ROAS
-- **Monthly sales:** About $8,300
-- **Best campaign:** Advantage+ generated 788 website purchases at $1.49 per purchase
-- **Setup:** Advantage+ and catalog sales campaigns ran alongside messaging campaigns for the hero product.
-
-## 5. USA Lead Generation — Sapphire Lead
-
-- **Result:** Monthly orders grew from 30 to 65, then 120
-- **Scope:** About 6 US clients with products priced from $57 to $130
-- **ROAS:** Improved from about 1.0 to a 2.8 peak
-
-## More
-
-50+ additional case studies have been shared on LinkedIn. See the portfolio for services, proof screenshots and contact details: https://gazisalauddinreaz.github.io
+- [Case Study 01](case-studies/cs01.md)
+- [Case Study 02](case-studies/cs02.md)
+- [Case Study 03](case-studies/cs03.md)
+- [Case Study 04](case-studies/cs04.md)
+- [Case Study 05](case-studies/cs05.md)
+- [Case Study 06](case-studies/cs06.md)
+- [Case Study 07](case-studies/cs07.md)
+- [Case Study 08](case-studies/cs08.md)
+- [Case Study 09](case-studies/cs09.md)
+- [Case Study 10](case-studies/cs10.md)
+- [Case Study 11](case-studies/cs11.md)
+- [Case Study 12](case-studies/cs12.md)
+- [Case Study 13](case-studies/cs13.md)
+- [Case Study 14](case-studies/cs14.md)
+- [Case Study 15](case-studies/cs15.md)
+- [Case Study 16](case-studies/cs16.md)
+- [Case Study 17](case-studies/cs17.md)
+- [Case Study 18](case-studies/cs18.md)
+- [Case Study 19](case-studies/cs19.md)
+- [Case Study 20](case-studies/cs20.md)
+- [Case Study 21](case-studies/cs21.md)
+- [Case Study 22](case-studies/cs22.md)
+- [Case Study 23](case-studies/cs23.md)
+- [Case Study 24](case-studies/cs24.md)
+- [Case Study 25](case-studies/cs25.md)
+- [Case Study 26](case-studies/cs26.md)
+- [Case Study 27](case-studies/cs27.md)
+- [Case Study 28](case-studies/cs28.md)
+- [Case Study 29](case-studies/cs29.md)
+- [Case Study 30](case-studies/cs30.md)
+- [Case Study 31](case-studies/cs31.md)
+- [Case Study 32](case-studies/cs32.md)
+- [Case Study 33](case-studies/cs33.md)
+- [Case Study 34](case-studies/cs34.md)
+- [Case Study 35](case-studies/cs35.md)
+- [Case Study 36](case-studies/cs36.md)
+- [Case Study 37](case-studies/cs37.md)
+- [Case Study 38](case-studies/cs38.md)
+- [Case Study 39](case-studies/cs39.md)
+- [Case Study 40](case-studies/cs40.md)
+- [Case Study 41](case-studies/cs41.md)
+- [Case Study 42](case-studies/cs42.md)
+- [Case Study 43](case-studies/cs43.md)
+- [Case Study 44](case-studies/cs44.md)
+- [Case Study 45](case-studies/cs45.md)
+- [Case Study 46](case-studies/cs46.md)
+- [Case Study 47](case-studies/cs47.md)
+- [Case Study 48](case-studies/cs48.md)
+- [Case Study 49](case-studies/cs49.md)
+- [Case Study 50](case-studies/cs50.md)
+- [Case Study 51](case-studies/cs51.md)
+- [Case Study 52](case-studies/cs52.md)
+- [Case Study 53](case-studies/cs53.md)
