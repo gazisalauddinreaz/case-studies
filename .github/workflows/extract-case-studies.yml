@@ -1,0 +1,42 @@
+name: Extract case studies archive
+"on":
+  push:
+    paths:
+      - case-studies-repo.zip
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract folders and commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          rm -rf /tmp/case-extract
+          mkdir -p /tmp/case-extract
+          unzip -q -o case-studies-repo.zip -d /tmp/case-extract
+          cs_dir=$(find /tmp/case-extract -type d -name case-studies -print | awk '{ print length, $0 }' | sort -n | head -1 | cut -d' ' -f2-)
+          img_dir=$(find /tmp/case-extract -type d -name images -print | awk '{ print length, $0 }' | sort -n | head -1 | cut -d' ' -f2-)
+          test -n "$cs_dir"
+          test -n "$img_dir"
+          mkdir -p case-studies images
+          cp -a "$cs_dir"/. case-studies/
+          cp -a "$img_dir"/. images/
+          md_count=$(find case-studies -maxdepth 1 -type f -name 'cs*.md' | wc -l)
+          img_count=$(find images -maxdepth 1 -type f | wc -l)
+          echo "case-study files: $md_count"
+          echo "image files: $img_count"
+          find case-studies -maxdepth 1 -type f | sort
+          find images -maxdepth 1 -type f | sort
+          test "$md_count" -eq 53
+          test "$img_count" -eq 53
+          rm -f case-studies-repo.zip all-case-studies.md
+          rm -f .github/workflows/extract-case-studies.yml
+          rmdir .github/workflows .github 2>/dev/null || true
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add 53 case studies and images"
+          git push
